@@ -28,6 +28,15 @@ Analisi biometrica e riconoscimento facciale forense.
 - **Antropometria forense**: stima dell'altezza da singola immagine (metrologia single-view) con intervalli di confidenza Monte Carlo, in linea con le raccomandazioni ENFSI
 - Interfaccia completamente bilingue **IT/EN**
 
+### 🟦 Fa.Re. Pixel
+Anonimizzazione video di volti e targhe.
+
+Nuovo strumento della suite Fa.Re., pensato per chi deve diffondere o depositare materiale video nel rispetto della privacy: individua e oscura in automatico volti e targhe con effetto mosaico irreversibile.
+
+- **Doppio motore IA**: Volti tramite InsightFace (riconosce anche soggetti di profilo o ruotati) e Targhe tramite YOLOv8 (individua e segue le targhe in movimento)
+- **Pensato per l'operatività**: Effetto pixelato definitivo (non un blur reversibile), accelerazione GPU NVIDIA (CUDA), copertura anti-sfarfallio (se l'IA perde il soggetto per un istante, l'area resta coperta) e margine di sicurezza automatico su volti e targhe
+- **Standard Fa.Re.**: Interfaccia dark coerente con la suite, attivazione con chiave HWID come gli altri tool e manifest di elaborazione (hash SHA-256 del sorgente + parametri)
+
 ### 💾 Fa.Re. ForensKit
 Suite di digital forensics per acquisizione, analisi e trascrizione.
 
@@ -95,7 +104,7 @@ Per informazioni, demo o richieste istituzionali è possibile utilizzare il modu
 
 ## Requisiti
 
-- **Sistema operativo:** Windows 10/11 (64 bit) per Vision, ForensKit, NEXUS e AREA
+- **Sistema operativo:** Windows 10/11 (64 bit) per Vision, Pixel, ForensKit, NEXUS e AREA
 - **Fa.Re. OS — Argus:** distribuzione live avviabile da USB (nessun sistema operativo richiesto sulla macchina di analisi)
 - **Distribuzione:** eseguibili standalone (nessuna installazione di Python richiesta)
 - **Connessione internet:** necessaria solo per l'attivazione della licenza; tutta l'elaborazione dei dati avviene **offline, in locale**

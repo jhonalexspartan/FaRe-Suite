@@ -31,11 +31,13 @@ Analisi biometrica e riconoscimento facciale forense.
 ### 🟦 Fa.Re. Pixel
 Anonimizzazione video di volti e targhe.
 
-Nuovo strumento della suite Fa.Re., pensato per chi deve diffondere o depositare materiale video nel rispetto della privacy: individua e oscura in automatico volti e targhe con effetto mosaico irreversibile.
+Strumento dedicato a chi deve diffondere o depositare materiale investigativo nel rispetto della privacy. Individua e oscura automaticamente volti e targhe garantendo un effetto mosaico irreversibile.
 
-- **Doppio motore IA**: Volti tramite InsightFace (riconosce anche soggetti di profilo o ruotati) e Targhe tramite YOLOv8 (individua e segue le targhe in movimento)
-- **Pensato per l'operatività**: Effetto pixelato definitivo (non un blur reversibile), accelerazione GPU NVIDIA (CUDA), copertura anti-sfarfallio (se l'IA perde il soggetto per un istante, l'area resta coperta) e margine di sicurezza automatico su volti e targhe
-- **Standard Fa.Re.**: Interfaccia dark coerente con la suite, attivazione con chiave HWID come gli altri tool e manifest di elaborazione (hash SHA-256 del sorgente + parametri)
+- **Rilevamento ibrido**: integra InsightFace per riconoscere i volti (anche di profilo o parzialmente ruotati) e YOLOv8 per il tracciamento fluido delle targhe in movimento
+- **Oscuramento definitivo**: applica un effetto pixelato distruttivo che non può essere invertito (a differenza del classico blur) con un margine di sicurezza automatico sull'area target
+- **Continuità visiva (anti-sfarfallio)**: mantiene la zona coperta in modo persistente anche nel caso in cui l'algoritmo perda temporaneamente il soggetto durante i movimenti rapidi
+- **Ottimizzazione hardware**: sfrutta l'accelerazione tramite GPU NVIDIA (CUDA) per massimizzare le prestazioni operative
+- **Integrazione Fa.Re.**: riprende l'interfaccia dark della suite, adotta lo stesso sistema di protezione con licenza HWID e genera un manifest di elaborazione con hash SHA-256 a garanzia della procedura
 
 ### 💾 Fa.Re. ForensKit
 Suite di digital forensics per acquisizione, analisi e trascrizione.
